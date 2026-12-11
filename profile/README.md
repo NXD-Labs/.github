@@ -8,7 +8,6 @@
 
 [![Website](https://img.shields.io/badge/Website-nxdlabs.dev-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.nxdlabs.dev/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-About-18181B?style=for-the-badge&logo=react&logoColor=white)](https://about.nxdlabs.dev/)
-[![GitHub](https://img.shields.io/badge/GitHub-NXD--Labs-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/NXD-Labs)
 
 </div>
 
